@@ -522,20 +522,20 @@ export const modelData: ModelData = {
    * Videos never autoplay with sound.
    */
   videos: [
-  /**{
+  {
     title: "Mayraa Matani Model Shoot",
     category: "Fashion",
     thumbnail: "/portfolio/profile.JPG",
-    src: "/portfolio/videos/Video-name.mp4",
+    src: "/portfolio/videos/Mayraa (1).mp4",
     type: "mp4",
   },
   {
     title: "Mayraa Matani Model Shoot",
     category: "Fashion",
     thumbnail: "/portfolio/profile.JPG",
-    src: "/portfolio/videos/Video-name-compressed.mp4",
+    src: "/portfolio/videos/Mayraa.mp4",
     type: "mp4",
-  },*/
+  },
 ],
 
    
